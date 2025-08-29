@@ -5,7 +5,7 @@ import com.example.coffee_shop.service.Receive_PurchaseService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api/receive-purchases")
 public class Receive_PurchaseController {
